@@ -1,6 +1,6 @@
 Hi there 👋
 
-<🥾 TrailPulse — Interactive iOS Hiking Journal
+🥾 TrailPulse — Interactive iOS Hiking Journal
 
 A lightweight, native iOS hiking journal built with **SwiftUI** and **SwiftData**. Features a tactile, animated sun widget that detects your trailhead location and generates real-time microclimate advice.
 
@@ -22,12 +22,12 @@ A lightweight, native iOS hiking journal built with **SwiftUI** and **SwiftData*
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 I’m currently working on ... more apps and other ideas 
+- 🌱 I’m currently learning ... im still learning coding its very new to me!
+- 👯 I’m looking to collaborate on ... any fun apps or coding challenges 
+- 🤔 I’m looking for help with ... anything really im open to suggestions 
+- 💬 Ask me about ... coffee and hiking trails!
+- 📫 How to reach me: ... hit me up on GitHub
+- 😄 Pronouns: ... nonbinary 
+- ⚡ Fun fact: ... i love nature 
 -->
